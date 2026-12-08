@@ -31,6 +31,7 @@ export default function Home() {
             <h1 id="intro">Hi, I’m <em>Kiko.</em></h1>
             <p className="tagline">Serious about building things. <br />Curious about everything else.</p>
             <p className="bio">I grew up in Hong Kong and now call Marin home, just north of the Golden Gate Bridge. I lead engineering teams and make art with code. I’m curious about what we can make together and how it shapes our daily lives. That curiosity comes close to home in my work as a commissioner on Corte Madera’s Parks and Recreation Commission, where I help care for the public spaces we share.</p>
+            <a className="text-link" href="https://www.linkedin.com/in/kikolam/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a>
           </div>
 
           <figure className="art" id="bloom-playground">
