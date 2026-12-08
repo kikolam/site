@@ -31,7 +31,6 @@ export default function Home() {
             <h1 id="intro">Hi, I’m <em>Kiko.</em></h1>
             <p className="tagline">Serious about building things. <br />Curious about everything else.</p>
             <p className="bio">I grew up in Hong Kong and now call Marin home, just north of the Golden Gate Bridge. I lead engineering teams and make art with code. I’m curious about what we can make together and how it shapes our daily lives. That curiosity comes close to home in my work as a commissioner on Corte Madera’s Parks and Recreation Commission, where I help care for the public spaces we share.</p>
-            <a className="text-link" href="https://www.linkedin.com/in/kikolam/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a>
           </div>
 
           <figure className="art" id="bloom-playground">
@@ -82,7 +81,21 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer wrap"><span><span className="flower" aria-hidden="true">✻</span> Kiko Lam</span><a className="text-link" href="#home">Back to top</a></footer>
+      <footer className="footer wrap">
+        <div className="footer-identity">
+          <span><span className="flower" aria-hidden="true">✻</span> Kiko Lam</span>
+          <a className="social-link" href="https://www.linkedin.com/in/kikolam/" target="_blank" rel="noopener noreferrer" aria-label="Kiko Lam on LinkedIn" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <rect x="1" y="1" width="22" height="22" rx="2" />
+              <g fill="var(--paper)">
+                <circle cx="6.5" cy="6" r="1.5" />
+                <path d="M5 9h3v10H5zM10 9h3v1.4c.7-1.1 1.7-1.6 3-1.6 2.5 0 3 1.6 3 4V19h-3v-5.5c0-1.3-.3-2-1.4-2-1.2 0-1.6.8-1.6 2V19h-3z" />
+              </g>
+            </svg>
+          </a>
+        </div>
+        <a className="text-link" href="#home">Back to top</a>
+      </footer>
 
       <style jsx global>{`
         :root {
@@ -159,6 +172,9 @@ export default function Home() {
         .now ul { padding-left: 1.1rem; margin: 0; align-self: center; }
         .now li + li { margin-top: .4rem; }
         .footer { display: flex; justify-content: space-between; align-items: center; color: var(--wine); border-top: 1px solid var(--rule); padding-block: 1rem 2.1rem; }
+        .footer-identity { display: flex; align-items: center; gap: .4rem; }
+        .social-link { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; }
+        .social-link:hover { color: var(--blue); }
         @media (max-width: 820px) {
           .hero { grid-template-columns: 1fr 1fr; gap: 1.75rem; }
           h1 { font-size: clamp(3.6rem, 10vw, 5.4rem); }
