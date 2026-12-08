@@ -1,6 +1,7 @@
 {
   "name": "kiko-site",
   "engines": {
+    "node": "26.x",
     "ace": "beta"
   },
   "dependencies": {
@@ -16,8 +17,8 @@
   },
   "scripts": {
     "dev": "next",
-    "build": "next build",
-    "now-build": "next build",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider next build",
+    "now-build": "NODE_OPTIONS=--openssl-legacy-provider next build",
     "start": "NODE_ENV=production node server"
   }
 }
